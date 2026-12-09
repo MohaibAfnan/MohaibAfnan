@@ -29,7 +29,7 @@ class SoftwareEngineer:
     def __init__(self):
         self.name = "Mohaib Afnan"
         self.role = "Full-Stack Web, Mobile & Desktop Developer"
-        self.location = "Pakistan 🇵🇰"
+        self.location = "Pakista"
         self.core_focus = [
             "Multi-Tenant SaaS Platforms",
             "Cross-Platform Desktop & Mobile Apps (Flutter)",
