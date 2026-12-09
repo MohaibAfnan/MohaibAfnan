@@ -11,15 +11,16 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MohaibAfnan&label=Profile%20Views&color=00b894&style=for-the-badge" alt="Profile Views" />
-  <a href="mailto:mohaibraskhani@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mohaibraskhani%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:mohaibrakshani@gmail.com">
+    <img src="https://img.shields.io/badge/Email-mohaibrakshani%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/MohaibAfnan?tab=followers">
-    <img src="https://img.shields.io/github/followers/MohaibAfnan?label=Followers&style=for-the-badge&color=0984e3" alt="Followers" />
+  <a href="https://www.linkedin.com/in/mohaib-afnan-99777b2b3">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-</p>
-
----
+  <a href="https://mohaib.afnan.tasksnests.com">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-00F5D4?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfolio" />
+  </a>
+</p>---
 
 ### 👨‍💻 About Me
 
