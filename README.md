@@ -1,8 +1,6 @@
 <!-- Animated Developer Header -->
 <div align="center">
-  <picture>
-    <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Full-Stack Software Engineer" />
-  </picture>
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Full-Stack Software Engineer" />
 </div>
 
 <!-- Dual-Layer Neon Typing Animation -->
@@ -41,7 +39,7 @@ class SoftwareEngineer:
         self.name = "Mohaib Afnan"
         self.company = "Balochistan IT Services"
         self.role = "Full-Stack Web, Mobile & Desktop Developer"
-        self.location = "Quetta, Pakistan 🇵🇰"
+        self.location = "Quetta, Pakistan "
         self.core_focus = [
             "Multi-Tenant SaaS Platforms",
             "Cross-Platform Desktop & Mobile Apps (Flutter)",
@@ -107,8 +105,6 @@ class SoftwareEngineer:
 <!-- Neon Divider -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
-### 📊 Live GitHub Analytics & Contribution Pulse
-
 ### 📊 Live GitHub Analytics & Achievements
 
 <div align="center">
@@ -119,17 +115,6 @@ class SoftwareEngineer:
 
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=MohaibAfnan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="🏆 GitHub Trophies" />
-</div>
-
-
-<br/>
-
-<!-- Reliable Animated Contribution Snake / Activity Pulse with Automatic Fallback -->
-<div align="center">
-  <picture>
-    <source srcset="https://github-readme-activity-graph.vercel.app/graph?username=MohaibAfnan&bg_color=1a1b27&color=00F5D4&line=00F5D4&point=E0FBFC&area=true&hide_border=true" />
-    <img src="https://img.shields.io/badge/GitHub%20Activity-Active%20Builder%20%7C%20View%20Contributions%20Below-1a1b27?style=for-the-badge&logo=github&logoColor=00F5D4" width="95%" alt="⚡ Live Contribution Activity Graph" />
-  </picture>
 </div>
 
 <!-- Neon Divider -->
