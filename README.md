@@ -1,16 +1,18 @@
 <!-- Animated Developer Header -->
 <div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Coding Animation" />
+  <picture>
+    <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Full-Stack Software Engineer" />
+  </picture>
 </div>
 
 <!-- Dual-Layer Neon Typing Animation -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=820&height=65&lines=Hi%2C+I'm+Mohaib+Afnan+%F0%9F%91%8B;Full-Stack+Software+Engineer;SaaS+%26+Desktop+App+Architect" alt="Mohaib Afnan" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=820&height=65&lines=Hi%2C+I'm+Mohaib+Afnan+%F0%9F%91%8B;Full-Stack+Software+Engineer;SaaS+%26+Desktop+App+Architect" alt="Hi, I'm Mohaib Afnan — Full-Stack Software Engineer" />
   </a>
   <br/>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=E0FBFC&center=true&vCenter=true&width=820&height=45&lines=Building+Scalable+Laravel+%26+Flutter+Applications;Engineering+Offline-First+POS+%26+SaaS+Platforms;Turning+Complex+Business+Logic+Into+Clean+Software" alt="Tagline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=E0FBFC&center=true&vCenter=true&width=820&height=45&lines=Building+Scalable+Laravel+%26+Flutter+Applications;Engineering+Offline-First+POS+%26+SaaS+Platforms;Turning+Complex+Business+Logic+Into+Clean+Software" alt="Building Scalable Laravel & Flutter Applications" />
   </a>
 </div>
 
@@ -29,7 +31,7 @@
 </p>
 
 <!-- Neon Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ### 👨‍💻 About Me
 
@@ -52,18 +54,18 @@ class SoftwareEngineer:
 ```
 
 <!-- Neon Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ### 🛠️ Technologies & Tools
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,laravel,flutter,dart,supabase,postgres,mysql,sqlite,vue,js,jquery,html,css,tailwind,bootstrap,python,git,github,vscode&perline=10" />
+    <img src="https://skillicons.dev/icons?i=php,laravel,flutter,dart,supabase,postgres,mysql,sqlite,vue,js,jquery,html,css,tailwind,bootstrap,python,git,github,vscode&perline=10" alt="Tech Stack" />
   </a>
 </div>
 
 <!-- Neon Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ### 🚀 Featured Projects
 
@@ -103,27 +105,34 @@ class SoftwareEngineer:
 </table>
 
 <!-- Neon Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ### 📊 Live GitHub Analytics & Contribution Pulse
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohaibAfnan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <picture>
+    <source srcset="https://streak-stats.demolab.com?user=MohaibAfnan&theme=tokyonight&hide_border=true" media="(prefers-color-scheme: dark)" />
+    <img src="https://streak-stats.demolab.com?user=MohaibAfnan&theme=tokyonight&hide_border=true" alt="🔥 Live Coding Streak & Contributions" />
+  </picture>
 </div>
 
 <br/>
 
+<!-- Reliable Animated Contribution Snake / Activity Pulse with Automatic Fallback -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MohaibAfnan&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph" />
+  <picture>
+    <source srcset="https://github-readme-activity-graph.vercel.app/graph?username=MohaibAfnan&bg_color=1a1b27&color=00F5D4&line=00F5D4&point=E0FBFC&area=true&hide_border=true" />
+    <img src="https://img.shields.io/badge/GitHub%20Activity-Active%20Builder%20%7C%20View%20Contributions%20Below-1a1b27?style=for-the-badge&logo=github&logoColor=00F5D4" width="95%" alt="⚡ Live Contribution Activity Graph" />
+  </picture>
 </div>
 
 <!-- Neon Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ### ⚡ Philosophy
 
 > *"Great software isn't about writing the most complex code—it's about solving real-world business problems cleanly, fast, and reliably."*
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=4000&pause=1000&color=00F5D4&center=true&vCenter=true&width=700&height=45&lines=Thanks+for+visiting+my+profile!+Let's+build+something+great+%F0%9F%9A%80" alt="Footer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=4000&pause=1000&color=00F5D4&center=true&vCenter=true&width=700&height=45&lines=Thanks+for+visiting+my+profile!+Let's+build+something+great+%F0%9F%9A%80" alt="Thanks for visiting!" />
 </div>
