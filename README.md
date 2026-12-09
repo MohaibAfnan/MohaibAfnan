@@ -1,14 +1,20 @@
-<!-- Animated Hero Header (Reliable Typing SVG) -->
+<!-- Animated Developer Header -->
+<div align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Coding Animation" />
+</div>
+
+<!-- Dual-Layer Neon Typing Animation -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=800&height=65&lines=Hi%2C+I'm+Mohaib+Afnan+%F0%9F%91%8B;Full-Stack+Software+Engineer;SaaS+%26+Desktop+App+Architect" alt="Mohaib Afnan" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=820&height=65&lines=Hi%2C+I'm+Mohaib+Afnan+%F0%9F%91%8B;Full-Stack+Software+Engineer;SaaS+%26+Desktop+App+Architect" alt="Mohaib Afnan" />
   </a>
   <br/>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=E0FBFC&center=true&vCenter=true&width=800&height=45&lines=Building+Scalable+Laravel+%26+Flutter+Applications;Engineering+Offline-First+POS+%26+SaaS+Platforms;Turning+Complex+Business+Logic+Into+Clean+Software" alt="Tagline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=E0FBFC&center=true&vCenter=true&width=820&height=45&lines=Building+Scalable+Laravel+%26+Flutter+Applications;Engineering+Offline-First+POS+%26+SaaS+Platforms;Turning+Complex+Business+Logic+Into+Clean+Software" alt="Tagline" />
   </a>
 </div>
 
+<!-- Social, Portfolio & Live View Badges -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MohaibAfnan&label=Profile%20Views&color=00b894&style=for-the-badge" alt="Profile Views" />
   <a href="mailto:mohaibrakshani@gmail.com">
@@ -20,7 +26,10 @@
   <a href="https://mohaib.afnan.tasksnests.com">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-00F5D4?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfolio" />
   </a>
-</p>---
+</p>
+
+<!-- Neon Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ### 👨‍💻 About Me
 
@@ -28,8 +37,9 @@
 class SoftwareEngineer:
     def __init__(self):
         self.name = "Mohaib Afnan"
+        self.company = "Balochistan IT Services"
         self.role = "Full-Stack Web, Mobile & Desktop Developer"
-        self.location = "Pakista"
+        self.location = "Quetta, Pakistan 🇵🇰"
         self.core_focus = [
             "Multi-Tenant SaaS Platforms",
             "Cross-Platform Desktop & Mobile Apps (Flutter)",
@@ -41,7 +51,8 @@ class SoftwareEngineer:
         return "Building fast, reliable, business-ready software that scales."
 ```
 
----
+<!-- Neon Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ### 🛠️ Technologies & Tools
 
@@ -51,7 +62,8 @@ class SoftwareEngineer:
   </a>
 </div>
 
----
+<!-- Neon Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ### 🚀 Featured Projects
 
@@ -65,7 +77,7 @@ class SoftwareEngineer:
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">🪺 <a href="https://github.com/MohaibAfnan">TaskNest</a></h3>
+      <h3 align="center">🪺 <a href="https://mohaib.afnan.tasksnests.com">TaskNest</a></h3>
       <p align="center">
         <b>Talent & Business Bridge Platform</b><br/>
         Built with <code>PHP</code> & <code>MySQL</code>. Connects verified skilled professionals directly with businesses for fast hiring, transparent proposals, and milestone collaboration.
@@ -90,9 +102,10 @@ class SoftwareEngineer:
   </tr>
 </table>
 
----
+<!-- Neon Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### 📊 Live GitHub Analytics
+### 📊 Live GitHub Analytics & Contribution Pulse
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohaibAfnan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -101,20 +114,16 @@ class SoftwareEngineer:
 <br/>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MohaibAfnan&theme=tokyonight" alt="Profile Details" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MohaibAfnan&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph" />
 </div>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MohaibAfnan&theme=tokyonight" alt="Repos per Language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohaibAfnan&theme=tokyonight" alt="Stats" />
-</div>
+<!-- Neon Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
----
-
-### ⚡ Fun Fact & Philosophy
+### ⚡ Philosophy
 
 > *"Great software isn't about writing the most complex code—it's about solving real-world business problems cleanly, fast, and reliably."*
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=4000&pause=1000&color=00F5D4&center=true&vCenter=true&width=600&height=40&lines=Thanks+for+visiting+my+profile!+Let's+build+something+great." alt="Footer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=4000&pause=1000&color=00F5D4&center=true&vCenter=true&width=700&height=45&lines=Thanks+for+visiting+my+profile!+Let's+build+something+great+%F0%9F%9A%80" alt="Footer" />
 </div>
