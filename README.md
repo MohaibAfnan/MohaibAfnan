@@ -1,12 +1,11 @@
-<!-- Animated Top Wave Banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Mohaib%20Afnan&fontSize=52&fontColor=00F5D4&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20SaaS%20%26%20Desktop%20Architect&descSize=18&descAlignY=60&descColor=E0FBFC" width="100%" />
-</div>
-
-<!-- Animated Typing Sub-Header -->
+<!-- Animated Hero Header (Reliable Typing SVG) -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=80&lines=Building+Scalable+Laravel+%26+Flutter+Applications;Engineering+Offline-First+POS+%26+SaaS+Platforms;Turning+Complex+Business+Logic+Into+Clean+Software" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=800&height=65&lines=Hi%2C+I'm+Mohaib+Afnan+%F0%9F%91%8B;Full-Stack+Software+Engineer;SaaS+%26+Desktop+App+Architect" alt="Mohaib Afnan" />
+  </a>
+  <br/>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=E0FBFC&center=true&vCenter=true&width=800&height=45&lines=Building+Scalable+Laravel+%26+Flutter+Applications;Engineering+Offline-First+POS+%26+SaaS+Platforms;Turning+Complex+Business+Logic+Into+Clean+Software" alt="Tagline" />
   </a>
 </div>
 
@@ -95,12 +94,18 @@ class SoftwareEngineer:
 ### 📊 Live GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MohaibAfnan&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohaibAfnan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohaibAfnan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MohaibAfnan&theme=tokyonight" alt="Profile Details" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohaibAfnan&theme=tokyonight&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MohaibAfnan&theme=tokyonight" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohaibAfnan&theme=tokyonight" alt="Stats" />
 </div>
 
 ---
@@ -109,7 +114,6 @@ class SoftwareEngineer:
 
 > *"Great software isn't about writing the most complex code—it's about solving real-world business problems cleanly, fast, and reliably."*
 
-<!-- Animated Bottom Wave Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=4000&pause=1000&color=00F5D4&center=true&vCenter=true&width=600&height=40&lines=Thanks+for+visiting+my+profile!+Let's+build+something+great." alt="Footer" />
 </div>
