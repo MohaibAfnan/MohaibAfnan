@@ -113,9 +113,7 @@ class SoftwareEngineer:
 
 <br/>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MohaibAfnan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="🏆 GitHub Trophies" />
-</div>
+
 
 <!-- Neon Divider -->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
