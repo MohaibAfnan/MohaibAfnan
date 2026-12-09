@@ -109,12 +109,18 @@ class SoftwareEngineer:
 
 ### 📊 Live GitHub Analytics & Contribution Pulse
 
+### 📊 Live GitHub Analytics & Achievements
+
 <div align="center">
-  <picture>
-    <source srcset="https://streak-stats.demolab.com?user=MohaibAfnan&theme=tokyonight&hide_border=true" media="(prefers-color-scheme: dark)" />
-    <img src="https://streak-stats.demolab.com?user=MohaibAfnan&theme=tokyonight&hide_border=true" alt="🔥 Live Coding Streak & Contributions" />
-  </picture>
+  <img src="https://streak-stats.demolab.com?user=MohaibAfnan&theme=tokyonight&hide_border=true" alt="🔥 Live Coding Streak & Contributions" />
 </div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=MohaibAfnan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="🏆 GitHub Trophies" />
+</div>
+
 
 <br/>
 
